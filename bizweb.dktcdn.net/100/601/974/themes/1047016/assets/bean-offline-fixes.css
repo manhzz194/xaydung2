@@ -1,0 +1,23 @@
+/* Offline fixes: show lazy images immediately and disable scroll animations. */
+html {
+  scroll-behavior: auto !important;
+}
+
+[data-aos],
+[data-aos^=fade],
+[data-aos^=zoom],
+[data-aos^=slide],
+.aos-init,
+.aos-animate {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Featured products should sit on a plain white background. */
+.section_product_tab,
+.section_product_tab_1 {
+  background-color: #fff !important;
+}
+

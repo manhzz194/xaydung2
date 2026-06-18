@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+bean-construction.mysapo.net	TRUE	/	FALSE	1999999999	cart	8dfa2f38d00d542c244df23a8417bb51
+bean-construction.mysapo.net	TRUE	/	FALSE	1999999999	cart_sig	987fec1fe82a85f47b409963883f4243
+bean-construction.mysapo.net	TRUE	/	FALSE	1999999999	_landing_page	%2F
+bean-construction.mysapo.net	TRUE	/	FALSE	1999999999	cart_currency	VND
+bean-construction.mysapo.net	TRUE	/	FALSE	1999999999	samesite	none
+

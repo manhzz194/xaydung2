@@ -1,0 +1,25 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 18 Jun 2026 15:53:23 at https://bean-construction.mysapo.net/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://bean-construction.mysapo.net/ -O1 "E:\WEBANTROM\XD_BEAN" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:57:23	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/header_pattent.png?1776407985038 (from https://bean-construction.mysapo.net/)
+15:57:23	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/footer_pattent.png?1776407985038 (from https://bean-construction.mysapo.net/)
+15:57:31	Error: 	"Not Found" (404) at link https://bean-construction.mysapo.net/s (from https://bean-construction.mysapo.net/)
+16:04:53	Error: 	"Not Found" (404) at link https://bean-construction.mysapo.net/cdn-cgi/l/email-protection (from https://bean-construction.mysapo.net/)
+16:05:07	Error: 	"Not Found" (404) at link https://bean-construction.mysapo.net/products/ (from https://bean-construction.mysapo.net/)
+16:12:43	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/cookie.js?1776407985038 (from https://bean-construction.mysapo.net/cart)
+16:15:21	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/ico-select_1.png?1775525156190 (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/style_page.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/next_icon.png?1775525156190 (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/prev_icon.png?1775525156190 (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/images/ui-icons_555555_256x240.png (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/images/ui-icons_ffffff_256x240.png (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/images/ui-icons_777620_256x240.png (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/images/ui-icons_cc0000_256x240.png (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+16:17:14	Error: 	"Not Found" (404) at link bizweb.dktcdn.net/100/601/974/themes/1047016/assets/images/ui-icons_777777_256x240.png (from bizweb.dktcdn.net/100/601/974/themes/1047016/assets/jquery-ui-min.scss.css?1776407985038)
+
+HTTrack Website Copier/3.49-2 mirror complete in 24 minutes 24 seconds : 737 links scanned, 721 files written (81036964 bytes overall) [52302917 bytes received at 35726 bytes/sec], 39957408 bytes transferred using HTTP compression in 177 files, ratio 25%, 2.6 requests per connection
+(14 errors, 0 warnings, 0 messages)
